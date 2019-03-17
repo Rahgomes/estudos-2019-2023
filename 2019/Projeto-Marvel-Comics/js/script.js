@@ -11,7 +11,7 @@ var marvel = {
                 var element = data.data.results[i];
 
                 dtComics += "<div class='data-comics'>";
-                dtComics += "<a href='" +element.urls[0].url+"'target='_blank'>";
+                dtComics += "<a href='details-comics.html'target='_self'>";
                 dtComics += " <img src='"+element.thumbnail.path +"/portrait_fantastic."+element.thumbnail.extension+"' />";
                 dtComics += "</a>";
                 dtComics += "<h3 class='comics-title'>" +element.title+ "</h3>";
