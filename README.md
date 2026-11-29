@@ -1,5 +1,8 @@
 # Estudos e projetos de 2019 a 2023
 
+Meus primeiros anos como dev: cursos (Alura, IGTI, Rocketseat, Udemy), imersões, desafios e projetos pessoais.
+Cada pasta era um repositório separado e foi trazida para cá com o histórico de commits completo, organizada pelo ano em que começou.
+
 | Ano | Projeto | Linguagem | Descrição |
 |---|---|---|---|
 | 2019 | [-100DaysOfCode](2019/-100DaysOfCode) | JavaScript |  |
